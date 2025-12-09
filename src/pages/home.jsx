@@ -16,7 +16,7 @@ import coconutLogo from "../images/coconut.png";
 
 
 
-export default function Home() {
+export default function home() {
   return (
     <div className="overlay">
 
